@@ -1,7 +1,7 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
-## AIM: 
+.### DATE: 07.12.2026
+## AIM: .
 ### To prototype the given part model design in 3D Printer.
 
 ## REQUIREMENTS:
@@ -46,6 +46,8 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+<img width="1280" height="947" alt="WhatsApp Image 2026-12-20 at 1 25 29 PM (1)" src="https://github.com/user-attachments/assets/cc39dc1b-d7b8-436e-8b3c-3c83fb507ce9" />
+
 
 ### Name:
 ### Register Number:
