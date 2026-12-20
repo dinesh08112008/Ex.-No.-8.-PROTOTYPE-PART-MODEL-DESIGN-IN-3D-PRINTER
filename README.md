@@ -49,8 +49,8 @@
 <img width="1280" height="947" alt="WhatsApp Image 2026-12-20 at 1 25 29 PM (1)" src="https://github.com/user-attachments/assets/cc39dc1b-d7b8-436e-8b3c-3c83fb507ce9" />
 
 
-### Name:
-### Register Number:
+### Name: Dinesh A 
+### Register Number:26013387
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
